@@ -1,0 +1,181 @@
+{
+  "name": "Test LMI",
+  "nodes": [
+    {
+      "type": "action",
+      "command": "Open https://lmidemo.netlify.app"
+    },
+    {
+      "type": "test",
+      "command": "The header of the page should be \"Choose Your Insurance Coverage\""
+    },
+    {
+      "type": "action",
+      "command": "Select Auto Insurance"
+    },
+    {
+      "type": "test",
+      "command": "The content should be \"Selected: Auto Insurance\""
+    },
+    {
+      "type": "action",
+      "command": "Click on \"Continue\""
+    },
+    {
+      "type": "action",
+      "command": "Fill the 5-digit ZIP code \"12345\""
+    },
+    {
+      "type": "action",
+      "command": "Enter the business name \"qwerty\""
+    },
+    {
+      "type": "action",
+      "command": "Enter the business description or code \"wertju\""
+    },
+    {
+      "type": "action",
+      "command": "Click on \"Start quote\""
+    },
+    {
+      "type": "test",
+      "command": "The page should navigate to Account Information with header \"Account information\""
+    },
+    {
+      "type": "action",
+      "command": "Enter the DBA name \"qwerty\""
+    },
+    {
+      "type": "action",
+      "command": "Enter the primary location street address \"123 Main St\""
+    },
+    {
+      "type": "action",
+      "command": "Enter the Apt./Suite/Unit number \"Suite 100\""
+    },
+    {
+      "type": "action",
+      "command": "Enter the city \"Hyderabad\""
+    },
+    {
+      "type": "action",
+      "command": "Select the state \"CA\""
+    },
+    {
+      "type": "action",
+      "command": "Select the fire district \"PHOENIX FPSA\""
+    },
+    {
+      "type": "action",
+      "command": "Enter the phone number \"123-456-7890\""
+    },
+    {
+      "type": "action",
+      "command": "Select the legal entity \"LLC\""
+    },
+    {
+      "type": "action",
+      "command": "Enter the agency number \"5901106\""
+    },
+    {
+      "type": "action",
+      "command": "Click on \"Next\""
+    },
+    {
+        "type": "action",
+        "command": "Enter the Effective date in format mm/dd/yyyy"
+    },
+    {
+      "type": "action",
+      "command": "Enter the Expiration date in format mm/dd/yyyy"
+    },
+    {
+        "type": "action",
+        "command": "Enter the Override rate as of date"
+    },
+    {
+        "type": "action",
+        "command": "Enter the Rate as of date in format mm/dd/yyyy"
+    },
+    {
+        "type": "action",
+        "command": "Enter the Version description (0/90 characters)"
+    },
+    {
+        "type": "action",
+        "command": "Enter the Description of operations (e.g., description of business activities)"
+    },
+    {
+        "type": "action",
+        "command": "Click on \"Save and continue\" button"
+    },
+    {
+      "type" :"test",
+      "command" : "The content should be \"Business Information\""
+    },
+      {
+        "type": "action",
+        "command": "Select the business description \"Candle Or Candleholders Mfrers (SIC No. 3999)\""
+      },
+      {
+        "type": "action",
+        "command": "Select \"Yes\" for the question about 2 or more moving violations"
+      },
+      {
+        "type": "action",
+        "command": "Select \"No\" for the question about supporting policy with Liberty Mutual"
+      },
+      {
+        "type": "action",
+        "command": "Enter \"2010\" for year business founded"
+      },
+      {
+        "type": "action",
+        "command": "Enter \"5\" for number of full-time employees"
+      },
+      {
+        "type": "action",
+        "command": "Enter \"2\" for number of part-time employees"
+      },
+      {
+        "type": "action",
+        "command": "Enter \"1\" for number of seasonal employees"
+      },
+      {
+        "type": "action",
+        "command": "Enter \"John\" as First name"
+      },
+      {
+        "type": "action",
+        "command": "Enter \"Doe\" as Last name"
+      },
+      {
+        "type": "action",
+        "command": "Select \"01/01/1980\" for Date of Birth"
+      },
+      {
+        "type": "action",
+        "command": "Enter \"123 Main St\" as Home Address"
+      },
+      {
+        "type": "action",
+        "command": "Enter \"Phoenix\" as City"
+      },
+      {
+        "type": "action",
+        "command": "Select \"AZ\" as State"
+      },
+      {
+        "type": "action",
+        "command": "Enter \"85001\" as ZIP Code"
+      },
+      {
+        "type": "action",
+        "command": "Select \"Yes\" for adding principal business owner as a driver"
+      },
+      {
+        "type": "action",
+        "command": "Click on \"Save and continue\" button"
+    }    
+  ]
+}

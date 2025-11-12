@@ -1,0 +1,58 @@
+{
+  "name": "Test Filters on Alonzo AI Search",
+  "nodes": [
+    {
+      "type": "action",
+      "command": "Open https://dev.athlytesports.com/login"
+    },
+    {
+      "type": "action",
+      "command": "Type in 'CanisiusUser' in the username field"
+    },
+    {
+      "type": "action",
+      "command": "Type in 'Password123' in the password field"
+    },
+    {
+      "type": "action",
+      "command": "Press on Login button"
+    },
+    {
+      "type": "action",
+      "command": "Press on \"Next(Step 1 of 2)\" button"
+    },
+    {
+      "type": "action",
+      "command": "Press on \"Finish\" button"
+    },
+    {
+      "type": "action",
+      "command": "Select \"Basketball(M)\" in the header"
+    },
+    {
+      "type": "action",
+      "command": "Enter 'Players with points > 20' in the search bar and press Enter"
+    },
+    {
+      "type": "action",
+      "command": "Wait for 5 seconds"
+    },
+    {
+        "type": "test",
+        "command": "The content should show \"Next(Step 1 of 2)\""
+    },
+    {
+      "type": "action",
+      "command": "Press on \"Next(Step 1 of 2)\""
+    },
+    {
+      "type": "action",
+      "command": "Press on \"Finish\""
+    },
+    {
+        "type": "test",
+        "command": "The \"PTS\" column should only have numbers > 20"
+    }
+
+  ]
+}
